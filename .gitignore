@@ -1,0 +1,38 @@
+# Vivado generated files
+.Xil/
+*.jou
+*.log
+*.pb
+*.str
+*.zip
+*.wdb
+*.wcfg
+*.vcd
+*.dcp
+*.rpt
+*.rpx
+*.xml
+*.html
+*.bit
+*.ltx
+
+# Vivado project/build output
+vivado/build/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.srcs/
+*.xpr
+
+# XSim output
+xsim.dir/
+webtalk*.jou
+webtalk*.log
+
+# Editor and OS files
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
